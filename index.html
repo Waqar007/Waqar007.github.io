@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waqar Tanveer · Computer Vision Researcher</title>
+  <meta name="description" content="Waqar Tanveer is a Senior Researcher and final-year PhD candidate at the University of León (GVIS), working on robust computer vision and vision-language learning.">
+  <meta name="author" content="Waqar Tanveer">
+  <meta name="theme-color" content="#007c83">
+  <!-- Update these URLs if the site is not published at https://waqar007.github.io/ -->
+  <link rel="canonical" href="https://waqar007.github.io/">
+  <meta property="og:url" content="https://waqar007.github.io/">
+  <meta property="og:image" content="https://waqar007.github.io/assets/img/photo.jpg">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Waqar Tanveer · Computer Vision Researcher">
+  <meta property="og:description" content="Senior Researcher and final-year PhD candidate at the University of León, working on robust computer vision and vision-language learning.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    /* Pick the colour theme before the page paints: saved choice, then system setting. */
+    (function () {
+      var t = null;
+      try { t = new URLSearchParams(location.search).get('theme') || localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Waqar Tanveer",
+    "jobTitle": "Senior Researcher",
+    "url": "https://waqar007.github.io/",
+    "image": "https://waqar007.github.io/assets/img/photo.jpg",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "University of León", "address": "León, Spain" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Air University, Islamabad" },
+      { "@type": "CollegeOrUniversity", "name": "COMSATS University Islamabad" }
+    ],
+    "knowsAbout": ["Computer Vision", "Deep Learning", "Vision-Language Models", "Facial Age Estimation", "Pattern Recognition", "Generative AI"],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=T6ZQJW0AAAAJ",
+      "https://orcid.org/0000-0001-5051-5596",
+      "https://github.com/Waqar007",
+      "https://www.linkedin.com/in/waqar-tanveer-013490140",
+      "https://gvis.unileon.es/team-waqar/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Inline icon set, used below with <use href="#i-..."> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></g></symbol>
+    <symbol id="i-scholar" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-7 10.2v4L12 21l7-3.8v-4L12 17l-7-3.8z"/></symbol>
+    <symbol id="i-orcid" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM8.2 9.6h1.5v7.1H8.2zM8.95 6.9a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9zM11.2 9.6h2.6c2.5 0 3.7 1.8 3.7 3.55 0 1.9-1.4 3.55-3.7 3.55h-2.6zm1.5 1.35v4.4h1.05c1.5 0 2.2-.95 2.2-2.2 0-1.15-.7-2.2-2.2-2.2z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.84-2.06 3.78-2.06 4.04 0 4.79 2.66 4.79 6.12V21h-4v-4.98c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.92 1.3-1.92 2.63V21h-4z"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10M19 21V10M9 21v-5h6v5M2 10l10-6 10 6"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+    <symbol id="i-face" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M6.5 13h11v2.5a3 3 0 0 1-3 3h-5a3 3 0 0 1-3-3z"/><path d="M9 9h.01M15 9h.01"/></g></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></g></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></g></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12 4 4 10-10"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></g></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 6h16M4 10h16M4 14h10M4 18h7"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 7H6a2 2 0 0 0-2 2v3h5V7zM20 7h-3a2 2 0 0 0-2 2v3h5V7zM9 12c0 3-1.5 4.5-4 5M20 12c0 3-1.5 4.5-4 5"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g></symbol>
+    <!-- Brand-coloured marks for the profile links -->
+    <symbol id="b-scholar" viewBox="0 0 512 512"><path fill="#4285F4" d="M256 411.12 0 202.667 256 0z"/><path fill="#356AC3" d="m256 411.12 256-208.453L256 0z"/><circle cx="256" cy="362.667" r="149.333" fill="#A0C3FF"/><path fill="#76A7FA" d="M121.037 298.667c23.968-50.453 75.392-85.334 134.963-85.334s110.995 34.881 134.963 85.334H121.037z"/></symbol>
+    <symbol id="b-orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#A6CE39"/><path fill="#fff" fill-rule="evenodd" d="M8.2 9.6h1.5v7.1H8.2zM8.95 6.9a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9zM11.2 9.6h2.6c2.5 0 3.7 1.8 3.7 3.55 0 1.9-1.4 3.55-3.7 3.55h-2.6zm1.5 1.35v4.4h1.05c1.5 0 2.2-.95 2.2-2.2 0-1.15-.7-2.2-2.2-2.2z"/></symbol>
+    <symbol id="b-linkedin" viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#0A66C2"/><path fill="#fff" transform="translate(4 4) scale(.65)" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.84-2.06 3.78-2.06 4.04 0 4.79 2.66 4.79 6.12V21h-4v-4.98c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.92 1.3-1.92 2.63V21h-4z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="#about"><span class="brand-mark" aria-hidden="true">WT</span>Waqar Tanveer</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme">
+        <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </nav>
+    <div class="progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== About ===================== -->
+    <section id="about" class="hero container">
+      <div class="portrait">
+        <img src="assets/img/photo.jpg" width="600" height="800" alt="Portrait of Waqar Tanveer">
+      </div>
+      <div class="hero-text">
+        <h1>Waqar Tanveer</h1>
+        <p class="role"><strong>Senior Researcher &amp; PhD Candidate</strong>
+          <span class="role-place"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Group for Vision and Intelligent Systems (GVIS), University of León, Spain</span></p>
+        <p class="bio">I am a final-year PhD candidate in Production and Computer Engineering, supervised by <a class="person" href="https://gvis.unileon.es/team-laura/">Dr. Laura Fernández-Robles</a> and <a class="person" href="https://gvis.unileon.es/team-edu/">Dr. Eduardo Fidalgo Fernández</a>, and I expect to complete my PhD in April 2027. My research focuses on robust computer vision and vision-language learning, currently applied to facial age estimation in unconstrained, partially occluded conditions.</p>
+        <ul class="chips" aria-label="Research interests">
+          <li>Computer Vision</li><li>Deep Learning</li><li>Vision-Language Models</li><li>Multimodal Learning</li>
+          <li>Generative AI</li><li>Pattern Recognition</li><li>Biometrics</li><li>Machine Learning</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-primary js-email" data-u="wtan" data-d="unileon.es" href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+        </div>
+        <ul class="profile-links" aria-label="Profiles">
+          <li><a href="https://scholar.google.com/citations?user=T6ZQJW0AAAAJ"><svg class="icon brand" aria-hidden="true"><use href="#b-scholar"/></svg>Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0001-5051-5596"><svg class="icon brand" aria-hidden="true"><use href="#b-orcid"/></svg>ORCID</a></li>
+          <li><a href="https://github.com/Waqar007"><svg class="icon brand brand-github" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/waqar-tanveer-013490140"><svg class="icon brand" aria-hidden="true"><use href="#b-linkedin"/></svg>LinkedIn</a></li>
+          <li><a href="https://gvis.unileon.es/team-waqar/"><svg class="icon brand brand-gvis" aria-hidden="true"><use href="#i-building"/></svg>GVIS</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="container" aria-label="At a glance">
+      <div class="stats">
+        <a class="stat" href="#publications"><b data-count="4">4</b><span>peer-reviewed publications, incl. a JCR Q1 journal</span><svg class="icon stat-go" aria-hidden="true"><use href="#i-right"/></svg></a>
+        <a class="stat" href="#datasets"><b data-count="3">3</b><span>open benchmark datasets with realistic occlusions</span><svg class="icon stat-go" aria-hidden="true"><use href="#i-right"/></svg></a>
+        <a class="stat" href="#teaching"><b data-count="3.5" data-suffix="+">3.5+</b><span>years of university teaching and supervision</span><svg class="icon stat-go" aria-hidden="true"><use href="#i-right"/></svg></a>
+        <a class="stat" href="#experience"><b data-count="3">3</b><span>countries of research: Spain, Sweden and Italy</span><svg class="icon stat-go" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </div>
+    </section>
+
+    <!-- ===================== News ===================== -->
+    <section id="news" class="section container">
+      <div class="section-head"><h2>News</h2></div>
+      <ul class="news">
+        <li><a class="news-item" href="#pub-icpr2026"><time datetime="2026-08"><span class="news-mon">Aug</span>2026</time><span class="news-body"><span class="news-venue">ICPR 2026<span class="news-place">Lyon, France</span></span><span class="news-text">Presented our occlusion benchmarks and released three open datasets</span></span><svg class="icon news-go" aria-hidden="true"><use href="#i-right"/></svg></a></li>
+        <li><a class="news-item" href="#pub-patrec2026"><time datetime="2025-12"><span class="news-mon">Dec</span>2025</time><span class="news-body"><span class="news-venue"><em>Pattern Recognition</em><span class="news-place">JCR Q1</span></span><span class="news-text">Paper on occlusion-robust age estimation published online</span></span><svg class="icon news-go" aria-hidden="true"><use href="#i-right"/></svg></a></li>
+        <li><a class="news-item" href="#exp-bologna"><time datetime="2025-09"><span class="news-mon">Sep</span>2025</time><span class="news-body"><span class="news-venue">University of Bologna<span class="news-place">Italy</span></span><span class="news-text">Started a research stay as a visiting PhD student</span></span><svg class="icon news-go" aria-hidden="true"><use href="#i-right"/></svg></a></li>
+        <li><a class="news-item" href="#pub-ja2025"><time datetime="2025-09"><span class="news-mon">Sep</span>2025</time><span class="news-body"><span class="news-venue">Jornadas de Automática 2025<span class="news-place">Cartagena, Spain</span></span><span class="news-text">Presented our comparison of CNNs and Vision Transformers for age estimation</span></span><svg class="icon news-go" aria-hidden="true"><use href="#i-right"/></svg></a></li>
+        <li><a class="news-item" href="#exp-leon"><time datetime="2024-09"><span class="news-mon">Sep</span>2024</time><span class="news-body"><span class="news-venue">GVIS · University of León<span class="news-place">Spain</span></span><span class="news-text">Joined GVIS and started my PhD</span></span><svg class="icon news-go" aria-hidden="true"><use href="#i-right"/></svg></a></li>
+      </ul>
+    </section>
+
+    <!-- ===================== Research ===================== -->
+    <section id="research" class="section container">
+      <div class="section-head"><h2>Research</h2></div>
+      <p class="lead">My research asks how to keep vision models reliable when real-world images are far from ideal: faces that are partly hidden, captured in the wild, or unlike the data a model was trained on.</p>
+      <div class="grid-3">
+        <article class="card card-link">
+          <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-face"/></svg></div>
+          <h3><a href="#pub-patrec2026">Occlusion-robust age estimation</a></h3>
+          <p>Models that estimate age reliably from faces that are partly hidden or captured in the wild.</p>
+          <p class="card-go">2 papers <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></p>
+        </article>
+        <article class="card card-link">
+          <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></div>
+          <h3><a href="#datasets">Realistic occlusion benchmarks</a></h3>
+          <p>Diffusion-generated, human-validated facial occlusions for measuring how robust age estimators really are.</p>
+          <p class="card-go">Open datasets <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></p>
+        </article>
+        <article class="card card-link">
+          <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></div>
+          <h3><a href="#under-review">Vision-language learning</a></h3>
+          <p>Language guidance for more accurate and generalizable age estimation: the focus of my PhD thesis.</p>
+          <p class="card-go">Under review and in preparation <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></p>
+        </article>
+      </div>
+
+      <h3 class="subhead">Research projects</h3>
+      <div class="grid-3">
+        <article class="card card-link">
+          <p class="kicker">INCIBE · Strategic project</p>
+          <h3><a href="https://portalcientifico.unileon.es/proyectos/787601/detalle?lang=en">LUCIA</a></h3>
+          <p>Leveraging Artificial Intelligence to Combat Cybercrime. Deep learning for facial age estimation under occlusion.</p>
+          <p class="card-go">Project page <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></p>
+        </article>
+        <article class="card card-link">
+          <p class="kicker">EACTDA · Tools4LEAs</p>
+          <h3><a href="https://portalcientifico.unileon.es/proyectos/1867397/detalle">CSAD</a></h3>
+          <p>Child Sexual Abuse Detector. Improving age estimation for the project, with the European Anti-Cybercrime Technology Development Association.</p>
+          <p class="card-go">Project page <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></p>
+        </article>
+        <article class="card card-link">
+          <p class="kicker">Technical consultancy</p>
+          <h3><a href="https://portalcientifico.unileon.es/proyectos/789697/detalle">AQUACORP</a></h3>
+          <p>Water-quality analysis using computer vision and deep learning techniques.</p>
+          <p class="card-go">Project page <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== Publications ===================== -->
+    <section id="publications" class="section container">
+      <div class="section-head">
+        <h2>Publications</h2>
+        <a class="head-link" href="https://scholar.google.com/citations?user=T6ZQJW0AAAAJ"><svg class="icon brand" aria-hidden="true"><use href="#b-scholar"/></svg>Google Scholar <svg class="icon icon-xs" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <p class="section-note"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg>Click a figure to enlarge it.</p>
+
+      <div class="pubs">
+        <article class="pub" id="pub-patrec2026">
+          <div class="pub-main">
+            <figure class="pub-figure">
+              <a class="pub-fig fig-tall js-zoom" href="assets/img/pubs/patrec2026.webp">
+                <img src="assets/img/pubs/patrec2026.webp" alt="Pipeline of the two-phase approach: occlusion removal, then age estimation with a Swin Transformer, ARCM and MTAH" width="1600" height="1798" loading="lazy">
+                <span class="zoom-hint"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg>Enlarge</span>
+              </a>
+              <figcaption class="fig-desc"><span class="fig-label">Fig. 1</span> An overview of our two-phase proposed approach for occluded facial age estimation. In phase 1, the input images are aligned and cropped using dlib 68-point facial landmark extraction. DeepFillv2 is used to remove occlusions from occluded images. In the second phase, the reconstructed images are fed into the Swin Transformer for feature extraction. The features from the Swin Transformer are further processed by an Attentive Residual Convolution Module (ARCM), which refines feature details using attention and residual learning. The refined features are fused and input to a Multi-Task Age Head (MTAH) for age estimation.</figcaption>
+            </figure>
+            <div class="pub-body">
+              <div class="badges"><span class="badge badge-journal">Journal</span><span class="badge badge-q1">JCR Q1</span><span class="badge">2026</span></div>
+              <h3 class="pub-title"><a href="https://doi.org/10.1016/j.patcog.2025.112917">Overcoming occlusions in the wild: A multi-task age head approach to age estimation</a></h3>
+              <p class="pub-authors"><span class="me">W. Tanveer</span>, <a class="person" href="https://gvis.unileon.es/team-laura/">L. Fernández-Robles</a>, <a class="person" href="https://gvis.unileon.es/team-edu/">E. Fidalgo</a>, V. González-Castro, E. Alegre</p>
+              <p class="pub-venue"><em>Pattern Recognition</em>, vol. 174, Article 112917, 2026</p>
+              <div class="finding">
+                <p class="finding-text"><b>Key finding</b>Removing occlusions first, then refining Swin Transformer features with ARCM and a multi-task age head, surpasses existing state-of-the-art methods for occluded facial age estimation (MAE in years).</p>
+                <ul class="finding-stats" aria-label="Key results">
+                  <li><b>3.00</b><span>MAE · FG-NET</span></li>
+                  <li><b>4.54</b><span>MAE · UTKFace</span></li>
+                  <li><b>2.53</b><span>MAE · MORPH</span></li>
+                </ul>
+              </div>
+              <div class="pub-links">
+                <a class="btn btn-sm" href="https://doi.org/10.1016/j.patcog.2025.112917"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                <button class="btn btn-sm js-toggle" type="button" aria-expanded="false" aria-controls="abs-patrec2026"><svg class="icon" aria-hidden="true"><use href="#i-text"/></svg>Abstract</button>
+                <a class="btn btn-sm" href="https://github.com/Waqar007/ARCM-MTAH-Occluded-Age-Estimation"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Code</a>
+                <button class="btn btn-sm js-toggle" type="button" aria-expanded="false" aria-controls="bib-patrec2026"><svg class="icon" aria-hidden="true"><use href="#i-quote"/></svg>Cite</button>
+              </div>
+              <div class="panel abstract" id="abs-patrec2026"><p>Facial age estimation has achieved considerable success under controlled conditions. However, in unconstrained real-world scenarios, which are often referred to as “in the wild”, age estimation remains challenging, especially when faces are partially occluded, which may obscure their visibility. To address this limitation, we propose a new approach integrating generative adversarial networks (GANs) and transformer architectures to enable robust age estimation from occluded faces. We employ an SN-Patch GAN to effectively remove occlusions, while an Attentive Residual Convolution Module (ARCM), paired with a Swin Transformer, enhances feature representation. Additionally, we introduce a Multi-Task Age Head (MTAH) that combines regression and distribution learning, further improving age estimation under occlusion. Experimental results on the FG-NET, UTKFace, and MORPH datasets demonstrate that our proposed approach surpasses existing state-of-the-art techniques for occluded facial age estimation by achieving an MAE of 3.00, 4.54, and 2.53 years, respectively.</p></div>
+              <div class="panel bibtex" id="bib-patrec2026"><button class="btn btn-sm js-copy" type="button">Copy</button><pre><code>@article{tanveer2026occlusions,
+  author  = {Tanveer, Waqar and Fern{\'a}ndez-Robles, Laura and Fidalgo, Eduardo and Gonz{\'a}lez-Castro, V{\'\i}ctor and Alegre, Enrique},
+  title   = {Overcoming occlusions in the wild: A multi-task age head approach to age estimation},
+  journal = {Pattern Recognition},
+  volume  = {174},
+  pages   = {112917},
+  year    = {2026},
+  doi     = {10.1016/j.patcog.2025.112917}
+}</code></pre></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub" id="pub-icpr2026">
+          <div class="pub-main">
+            <figure class="pub-figure">
+              <a class="pub-fig js-zoom" href="assets/img/pubs/icpr2026.webp">
+                <img src="assets/img/pubs/icpr2026.webp" alt="Pipeline: input faces, diffusion-based occlusion generation, occluded faces, human survey and age estimation" width="2000" height="837" loading="lazy">
+                <span class="zoom-hint"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg>Enlarge</span>
+              </a>
+              <figcaption class="fig-desc"><span class="fig-label">Fig. 2</span> Overview of the proposed pipeline. First, the input images, binary masks, and text embeddings are processed through multiple diffusion models to generate occluded versions of the input images. Second, a human survey is conducted to select the most effective diffusion method for each occlusion type. Finally, age estimation is performed on both occluded and non-occluded images to analyze the impact of occlusion on age estimation performance.</figcaption>
+            </figure>
+            <div class="pub-body">
+              <div class="badges"><span class="badge">Conference</span><span class="badge">Poster</span><span class="badge">2026</span><span class="badge badge-data"><svg class="icon" aria-hidden="true"><use href="#i-db"/></svg>Open data</span></div>
+              <h3 class="pub-title"><a href="https://doi.org/10.1007/978-3-032-31927-2_11">Evaluating Age Estimation Robustness Under Realistic Facial Occlusions</a></h3>
+              <p class="pub-authors"><span class="me">W. Tanveer</span>, A. Franco, G. Borghi, <a class="person" href="https://gvis.unileon.es/team-laura/">L. Fernández-Robles</a>, <a class="person" href="https://gvis.unileon.es/team-edu/">E. Fidalgo</a></p>
+              <p class="pub-venue"><em>International Conference on Pattern Recognition (ICPR 2026)</em>, LNCS vol. 16824, pp. 155–170, Springer, 2027</p>
+              <div class="finding">
+                <p class="finding-text"><b>Key finding</b>All five state-of-the-art age estimators degrade severely under realistic occlusions, for nearly all occlusion types across all three datasets; surgical masks raised MAE by up to 167% on MORPH.</p>
+                <ul class="finding-stats" aria-label="Key results">
+                  <li><b>5</b><span>age estimators benchmarked</span></li>
+                  <li><b>167%</b><span>largest MAE increase</span></li>
+                  <li><b>69</b><span>survey participants</span></li>
+                </ul>
+              </div>
+              <div class="pub-links">
+                <a class="btn btn-sm" href="https://doi.org/10.1007/978-3-032-31927-2_11"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                <button class="btn btn-sm js-toggle" type="button" aria-expanded="false" aria-controls="abs-icpr2026"><svg class="icon" aria-hidden="true"><use href="#i-text"/></svg>Abstract</button>
+                <!-- Code: when the repository is public, add <a class="btn btn-sm" href="REPO-URL"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Code</a> here -->
+                <button class="btn btn-sm js-toggle" type="button" aria-expanded="false" aria-controls="datasets"><svg class="icon" aria-hidden="true"><use href="#i-db"/></svg>Dataset</button>
+                <button class="btn btn-sm js-toggle" type="button" aria-expanded="false" aria-controls="bib-icpr2026"><svg class="icon" aria-hidden="true"><use href="#i-quote"/></svg>Cite</button>
+              </div>
+              <div class="panel abstract" id="abs-icpr2026"><p>Facial age estimation has shown notable progress under controlled conditions. However, in unconstrained real-world environments, accurate age estimation remains challenging. This difficulty becomes more severe when facial images contain partial occlusions, as these obstructions hide important age-related information. Moreover, there is no publicly available occluded age estimation dataset to improve performance in real-world scenarios. To overcome this issue, we propose and publicly release three new datasets FG-NET-O8, APPA-REAL-O8, and MORPH-O8 derived from existing benchmarks. These datasets contain eight types of realistic occlusions, providing a comprehensive testbed for age estimation under occlusions. These occlusions are generated using multiple diffusion-based methods, including Stable Diffusion Realistic Vision, Blended Latent Diffusion, and Fooocus, while preserving the facial identity of each subject. We also design and conduct a human survey to evaluate the quality of the generated occlusions. Furthermore, we test five state-of-the-art age estimation approaches to analyze the impact of real-world occlusions on age estimation performance. Experimental results demonstrate that all approaches exhibit severe performance degradation for nearly all occlusion types across all three datasets.</p></div>
+              <div class="panel bibtex" id="bib-icpr2026"><button class="btn btn-sm js-copy" type="button">Copy</button><pre><code>@inproceedings{tanveer2026robustness,
+  author    = {Tanveer, Waqar and Franco, A. and Borghi, G. and Fern{\'a}ndez-Robles, Laura and Fidalgo, Eduardo},
+  title     = {Evaluating Age Estimation Robustness Under Realistic Facial Occlusions},
+  booktitle = {International Conference on Pattern Recognition (ICPR 2026)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {16824},
+  pages     = {155--170},
+  publisher = {Springer},
+  year      = {2027},
+  doi       = {10.1007/978-3-032-31927-2_11}
+}</code></pre></div>
+            </div>
+          </div>
+
+          <!-- Open data released with the paper: opened by the Dataset button (links to #datasets open it too) -->
+          <div class="panel pub-data" id="datasets">
+            <figure class="pub-figure">
+              <a class="pub-fig fig-samples js-zoom" href="assets/img/pubs/icpr2026-samples.webp">
+              <img src="assets/img/pubs/icpr2026-samples.webp" alt="Grid of face images with eight kinds of generated occlusion, such as sunglasses, masks, scarves and tattoos" width="1600" height="1229" loading="lazy">
+              <span class="zoom-hint"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg>Enlarge</span>
+            </a>
+              <figcaption class="fig-desc"><span class="fig-label">Fig. 3</span> Original images with their binary masks and occluded versions. Columns 1, 4, 7, and 8 represent images from APPA-REAL, Columns 2 and 5 from MORPH, and Columns 3 and 6 from FG-NET. Rows 3–5 show occlusion results generated using Fooocus, SDRV, and BLD, respectively.</figcaption>
+            </figure>
+            <div class="pub-data-text">
+              <p class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-db"/></svg>Open data · released with this paper</p>
+              <h4>Occluded age-estimation benchmarks</h4>
+              <ul class="dataset-list" aria-label="Datasets">
+                <li><b>FG-NET-O8</b><span>from FG-NET</span></li>
+                <li><b>APPA-REAL-O8</b><span>from APPA-REAL</span></li>
+                <li><b>MORPH-O8</b><span>from MORPH</span></li>
+              </ul>
+              <p class="mini-label">Eight occlusion types</p>
+              <ul class="occ-list" aria-label="Occlusion types">
+                <li>Sunglasses</li><li>Surgical masks</li><li>Mouth scarves</li><li>Head coverings</li>
+                <li>Forehead coverings</li><li>Tattoos</li><li>Beard and moustache</li><li>Periocular makeup</li>
+              </ul>
+              <a class="btn btn-primary" href="https://github.com/Waqar007/Occluded_Age_Estimation_Datasets"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Get the datasets on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub" id="pub-ja2025">
+          <div class="pub-main">
+            <figure class="pub-figure">
+              <a class="pub-fig js-zoom" href="assets/img/pubs/ja2025.webp">
+                <img src="assets/img/pubs/ja2025.webp" alt="Pipeline: face cropping and alignment, then CNN and Vision Transformer models trained for age estimation" width="2000" height="671" loading="lazy">
+                <span class="zoom-hint"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg>Enlarge</span>
+              </a>
+              <figcaption class="fig-desc"><span class="fig-label">Fig. 1</span> Overview of the proposed pipeline for age estimation. The input images are first cropped and aligned and then processed through CNNs and Vision Transformers for the age estimation.</figcaption>
+            </figure>
+            <div class="pub-body">
+              <div class="badges"><span class="badge">Conference</span><span class="badge">Poster</span><span class="badge">2025</span></div>
+              <h3 class="pub-title"><a href="https://doi.org/10.17979/ja-cea.2025.46.12251">Comparative Analysis of CNNs and Vision Transformers for Age Estimation</a></h3>
+              <p class="pub-authors"><span class="me">W. Tanveer</span>, <a class="person" href="https://gvis.unileon.es/team-laura/">L. Fernández-Robles</a>, <a class="person" href="https://gvis.unileon.es/team-edu/">E. Fidalgo</a>, V. González-Castro, E. Alegre, M. Mirjalili</p>
+              <p class="pub-venue"><em>Jornadas de Automática</em>, no. 46, 2025</p>
+              <div class="finding">
+                <p class="finding-text"><b>Key finding</b>The Swin Transformer outperformed all three CNNs (VGG-16, ResNet-50, EfficientNet-B0) and the other Vision Transformers (ViT, CaiT) on both datasets (MAE in years; CS: cumulative score).</p>
+                <ul class="finding-stats" aria-label="Key results">
+                  <li><b>2.79</b><span>MAE · FG-NET</span></li>
+                  <li><b>4.37</b><span>MAE · UTKFace</span></li>
+                  <li><b>83.90%</b><span>CS · FG-NET</span></li>
+                </ul>
+              </div>
+              <div class="pub-links">
+                <a class="btn btn-sm" href="https://doi.org/10.17979/ja-cea.2025.46.12251"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                <button class="btn btn-sm js-toggle" type="button" aria-expanded="false" aria-controls="abs-ja2025"><svg class="icon" aria-hidden="true"><use href="#i-text"/></svg>Abstract</button>
+                <a class="btn btn-sm" href="https://github.com/Waqar007/CNNs_ViTs_Facial_Age_Estimation"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Code</a>
+                <button class="btn btn-sm js-toggle" type="button" aria-expanded="false" aria-controls="bib-ja2025"><svg class="icon" aria-hidden="true"><use href="#i-quote"/></svg>Cite</button>
+              </div>
+              <div class="panel abstract" id="abs-ja2025"><p>Vision Transformers have recently gained significant importance in computer vision tasks due to their self-attention mechanisms. Previously, CNNs dominated the computer vision field by achieving remarkable results in various applications such as image classification, object recognition, and more. However, with the arrival of Vision Transformers, an intense competition has emerged between the two. This paper presents a comparative analysis of the performance of CNNs and Vision Transformers for the task of age estimation on the FG-NET and UTKFace datasets. We performed age estimation using six models, including three CNN models (VGG-16, ResNet-50, EfficientNet-B0) and three Vision Transformer models (ViT, CaiT, Swin). Our experimental results show that the Swin Transformer outperformed both CNN and other Vision Transformers, achieving a mean absolute error (MAE) of 2.79 years with a cumulative score (CS) of 83.90% on FG-NET and an MAE of 4.37 years with a CS of 68.73% on UTKFace.</p></div>
+              <div class="panel bibtex" id="bib-ja2025"><button class="btn btn-sm js-copy" type="button">Copy</button><pre><code>@inproceedings{tanveer2025comparative,
+  author    = {Tanveer, Waqar and Fern{\'a}ndez-Robles, Laura and Fidalgo, Eduardo and Gonz{\'a}lez-Castro, V{\'\i}ctor and Alegre, Enrique and Mirjalili, Milad},
+  title     = {Comparative Analysis of {CNNs} and Vision Transformers for Age Estimation},
+  booktitle = {Jornadas de Autom{\'a}tica},
+  number    = {46},
+  year      = {2025},
+  doi       = {10.17979/ja-cea.2025.46.12251}
+}</code></pre></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub" id="pub-inista2021">
+          <div class="pub-main">
+            <figure class="pub-figure">
+              <a class="pub-fig js-zoom" href="assets/img/pubs/inista2021.webp">
+                <img src="assets/img/pubs/inista2021.webp" alt="Pipeline: camera image sequences, DCGAN feature extraction, feature padding and similarity measurement" width="2000" height="804" loading="lazy">
+                <span class="zoom-hint"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg>Enlarge</span>
+              </a>
+              <figcaption class="fig-desc"><span class="fig-label">Fig. 2</span> An overview of our proposed approach for unsupervised person re-identification. DCGAN is trained using the image sequences of persons from multiple cameras. Discriminator of DCGAN is used as a feature extractor. The length of feature vectors is kept same through the padding of features. Similarity measurements have been taken using multiple distance metrics. S<sup>j</sup><sub>i</sub> represents the i-th image sequence in j-th camera.</figcaption>
+            </figure>
+            <div class="pub-body">
+              <div class="badges"><span class="badge">Conference</span><span class="badge">Oral</span><span class="badge">2021</span></div>
+              <h3 class="pub-title"><a href="https://doi.org/10.1109/INISTA52262.2021.9548328">Unsupervised Person Re-Identification based on Feature Learning of Deep Convolutional Generative Adversarial Network</a></h3>
+              <p class="pub-authors"><span class="me">W. Tanveer</span>, M. Habib Mahmood</p>
+              <p class="pub-venue"><em>IEEE International Conference on Innovations in Intelligent Systems and Applications (INISTA)</em>, pp. 1–6, 2021</p>
+              <div class="finding">
+                <p class="finding-text"><b>Key finding</b>Features learned by a DCGAN without any identity labels give person re-identification results comparable to existing approaches on PRID2011 (results below for 30 persons).</p>
+                <ul class="finding-stats" aria-label="Key results">
+                  <li><b>38.4%</b><span>Rank-1 · PRID2011</span></li>
+                  <li><b>96.0%</b><span>Rank-20 · PRID2011</span></li>
+                  <li><b>0</b><span>identity labels used</span></li>
+                </ul>
+              </div>
+              <div class="pub-links">
+                <a class="btn btn-sm" href="https://doi.org/10.1109/INISTA52262.2021.9548328"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+                <button class="btn btn-sm js-toggle" type="button" aria-expanded="false" aria-controls="abs-inista2021"><svg class="icon" aria-hidden="true"><use href="#i-text"/></svg>Abstract</button>
+                <!-- Code: when the repository is public, add <a class="btn btn-sm" href="REPO-URL"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Code</a> here -->
+                <button class="btn btn-sm js-toggle" type="button" aria-expanded="false" aria-controls="bib-inista2021"><svg class="icon" aria-hidden="true"><use href="#i-quote"/></svg>Cite</button>
+              </div>
+              <div class="panel abstract" id="abs-inista2021"><p>Most of the researchers are targeting the problem of person re-identification with supervised learning. Person re-identification problem requires a lot of pairwise manually annotated training data for each camera. This approach becomes impractical for large scale deployment because of the dependency on pairwise manually annotated data. In this paper, we propose an unsupervised approach for the person re-identification problem based on utilization of Generative Adversarial Network. We use Deep Convolutional Generative Adversarial Network for feature learning from image sequences of datasets as we prove that GANs learn the features effectively. In the feature learning process, we do not use any labels so this is a completely unsupervised process. Several similarity measures and a Cumulative Match Characteristic (CMC) Curve are used for the evaluation of our results. The experimental results show that our proposed approach gives comparable results to the existing state of the art approaches.</p></div>
+              <div class="panel bibtex" id="bib-inista2021"><button class="btn btn-sm js-copy" type="button">Copy</button><pre><code>@inproceedings{tanveer2021unsupervised,
+  author    = {Waqar Tanveer and M. Habib Mahmood},
+  title     = {Unsupervised Person Re-Identification based on Feature Learning of Deep Convolutional Generative Adversarial Network},
+  booktitle = {2021 IEEE International Conference on Innovations in Intelligent Systems and Applications (INISTA)},
+  pages     = {1--6},
+  year      = {2021},
+  doi       = {10.1109/INISTA52262.2021.9548328}
+}</code></pre></div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Under review and in preparation: kept anonymous (no titles, authors or topics), the same as in the CV. -->
+      <h3 class="subhead" id="under-review">Under review and in preparation</h3>
+      <div class="pubs">
+        <article class="pub review-card">
+          <div class="venue-seal" aria-hidden="true">
+            <span class="seal-name">CVPR</span>
+            <span class="seal-year">2027</span>
+          </div>
+          <div class="pub-body">
+            <div class="badges"><span class="badge badge-live"><span class="pulse" aria-hidden="true"></span>Under review</span><span class="badge">Conference</span><span class="badge">First author</span></div>
+            <h3 class="pub-title">Submitted a first-author paper</h3>
+            <p class="pub-venue"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2027)</em></p>
+          </div>
+          <ol class="review-steps" aria-label="Review status">
+            <li class="done"><span class="step-dot"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span class="step-label">Submitted</span></li>
+            <li class="current" aria-current="step"><span class="step-dot"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><span class="step-label">Under review</span></li>
+            <li><span class="step-dot"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg></span><span class="step-label">Decision</span></li>
+          </ol>
+        </article>
+        <article class="pub review-card">
+          <div class="venue-seal" aria-hidden="true">
+            <span class="seal-name seal-long">TPAMI</span>
+            <span class="seal-year">IEEE</span>
+          </div>
+          <div class="pub-body">
+            <div class="badges"><span class="badge">In preparation</span><span class="badge">Journal</span><span class="badge">First author</span></div>
+            <h3 class="pub-title">First-author paper in preparation</h3>
+            <p class="pub-venue"><em>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</em></p>
+          </div>
+          <ol class="review-steps" aria-label="Progress">
+            <li class="current" aria-current="step"><span class="step-dot"><svg class="icon" aria-hidden="true"><use href="#i-text"/></svg></span><span class="step-label">In preparation</span></li>
+            <li><span class="step-dot"><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></span><span class="step-label">Submission</span></li>
+            <li><span class="step-dot"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg></span><span class="step-label">Decision</span></li>
+          </ol>
+        </article>
+      </div>
+      <!-- END UNDER REVIEW AND IN PREPARATION -->
+    </section>
+
+    <!-- ===================== Experience ===================== -->
+    <section id="experience" class="section container">
+      <div class="section-head"><h2>Experience</h2></div>
+      <ol class="timeline">
+        <li class="tl-item" id="exp-leon">
+          <div class="tl-date">Sep 2024 – Present</div>
+          <div class="tl-body"><div class="tl-card">
+            <h3>Senior Researcher, Computer Vision &amp; Deep Learning</h3>
+            <p class="tl-org">GVIS, University of León, Spain</p>
+            <p>Vision and vision-language models for robust facial age estimation, distributed multi-GPU training on HPC clusters, applied research projects and undergraduate teaching.</p>
+          </div></div>
+        </li>
+        <li class="tl-item" id="exp-bologna">
+          <div class="tl-date">Sep – Dec 2025</div>
+          <div class="tl-body"><div class="tl-card">
+            <h3>Visiting PhD Student</h3>
+            <p class="tl-org">University of Bologna, Italy</p>
+            <p>Built the diffusion-based occlusion pipeline and ran the human perceptual study behind the <a href="#datasets">open benchmarks</a>.</p>
+          </div></div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-date">Sep 2023 – Aug 2024</div>
+          <div class="tl-body"><div class="tl-card">
+            <h3>Doctoral Researcher in Informatics</h3>
+            <p class="tl-org">University of Skövde, Sweden</p>
+            <p>Computer vision and deep learning for intelligent manufacturing and immersive technologies, a PRISMA systematic literature review, and 22 ECTS of doctoral coursework.</p>
+          </div></div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-date">Jan 2020 – Aug 2023</div>
+          <div class="tl-body"><div class="tl-card">
+            <h3>Lab Engineer</h3>
+            <p class="tl-org">Bahria University, Islamabad, Pakistan</p>
+            <p>Undergraduate engineering laboratories, curriculum and accreditation work, and project supervision (<a href="#teaching">details</a>).</p>
+          </div></div>
+        </li>
+        <li class="tl-item tl-minor">
+          <div class="tl-date">Feb – Aug 2018</div>
+          <div class="tl-body"><div class="tl-card">
+            <h3>Intern, Embedded Systems</h3>
+            <p class="tl-org">Experts Vision, Islamabad, Pakistan</p>
+            <p>Embedded systems and IoT applications, including wireless lighting control and real-time voltage, current and temperature monitoring using Arduino, GSM, Bluetooth and Wi-Fi.</p>
+          </div></div>
+        </li>
+        <li class="tl-item tl-minor">
+          <div class="tl-date">Nov 2017 – Jan 2018</div>
+          <div class="tl-body"><div class="tl-card">
+            <h3>Engineering Trainee</h3>
+            <p class="tl-org">Spine Engineering, Islamabad, Pakistan</p>
+            <p>Technical documentation, purchase orders and invoice records for telecommunications equipment.</p>
+          </div></div>
+        </li>
+        <li class="tl-item tl-minor">
+          <div class="tl-date">Jul – Aug 2015</div>
+          <div class="tl-body"><div class="tl-card">
+            <h3>Engineering Trainee, Aircraft Maintenance</h3>
+            <p class="tl-org">Pakistan International Airlines, Islamabad, Pakistan</p>
+            <p>Assisted aircraft maintenance engineers, with practical exposure to avionics and aircraft communication and navigation systems.</p>
+          </div></div>
+        </li>
+      </ol>
+
+      <h3 class="subhead">Skills</h3>
+      <div class="skills">
+        <div class="skill-group">
+          <h4>Models</h4>
+          <ul><li>CNNs</li><li>Vision Transformers</li><li>Vision-Language Models</li><li>GANs</li><li>Diffusion Models</li></ul>
+        </div>
+        <div class="skill-group">
+          <h4>Frameworks</h4>
+          <ul><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Hugging Face</li><li>OpenCV</li><li>MediaPipe</li><li>NumPy</li><li>Pandas</li></ul>
+        </div>
+        <div class="skill-group">
+          <h4>High-performance computing</h4>
+          <ul><li>Multi-GPU training</li><li>PyTorch DDP</li><li>SLURM</li><li>Apptainer</li><li>Docker</li></ul>
+        </div>
+        <div class="skill-group">
+          <h4>Languages &amp; tools</h4>
+          <ul><li>Python</li><li>MATLAB</li><li>C++</li><li>Git</li><li>Linux (Ubuntu)</li><li>Jupyter</li><li>LaTeX</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Teaching & Service ===================== -->
+    <section id="teaching" class="section container">
+      <div class="section-head"><h2>Teaching &amp; Service</h2></div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></div>
+          <p class="kicker">University of León · Undergraduate</p>
+          <h3>Artificial Vision</h3>
+          <p>Lectures and laboratory sessions on classical and deep-learning-based image segmentation.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></div>
+          <p class="kicker">University of Skövde · Undergraduate</p>
+          <h3>Virtual Intelligent Machine</h3>
+          <p>Lectures on computer vision and deep learning, with laboratory sessions.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></div>
+          <p class="kicker">Bahria University · 2020 – 2023</p>
+          <h3>Undergraduate laboratories</h3>
+          <p>Digital Image Processing, Artificial Intelligence, Signals and Systems, Electronics, Circuit Analysis and Computing Fundamentals.</p>
+        </article>
+      </div>
+      <ul class="checklist">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><b>Curriculum &amp; accreditation.</b> Designed laboratory experiments and contributed to curriculum development, course catalog updates, assessment rubrics, CLO–PLO mapping and Pakistan Engineering Council (PEC) accreditation visits at Bahria University.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><b>Supervision.</b> Undergraduate final-year project on deep-learning-based facial recognition for surveillance, access control and automated attendance.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><b>Reviewing.</b> <em>Image and Vision Computing</em> (Elsevier), 2026, and the WILD VISION Workshop at the British Machine Vision Conference (BMVC), 2026.</span></li>
+      </ul>
+    </section>
+
+    <!-- ===================== Education & Awards ===================== -->
+    <section id="education" class="section container">
+      <div class="section-head"><h2>Education &amp; Awards</h2></div>
+      <div class="two-col">
+        <div class="edu">
+          <article class="edu-item">
+            <p class="date-inline">Sep 2024 – Apr 2027 (expected)</p>
+            <h3>PhD in Production and Computer Engineering</h3>
+            <p class="tl-org">University of León, Spain</p>
+            <p class="edu-thesis">Thesis: <em>Robust and Generalizable Facial Age Estimation through Visual and Vision-Language Learning</em></p>
+          </article>
+          <article class="edu-item">
+            <p class="date-inline">Sep 2018 – Jan 2022</p>
+            <h3>MS in Electrical Engineering</h3>
+            <p class="tl-org">Air University, Islamabad, Pakistan · CGPA 3.77 / 4.00</p>
+            <!-- Thesis link copied from the CV: open it in a private window to check that anyone can view it. -->
+            <p class="edu-thesis">Thesis: <em>Self-Supervised Tracklet Learning and Generation for Person re-identification using Generative Adversarial Networks</em> · <a href="https://drive.google.com/file/d/1GxbgqKHaLlsywdOuBooTj6SDRJjc89ld/view?usp=sharing">Read the thesis</a></p>
+          </article>
+          <article class="edu-item">
+            <p class="date-inline">Sep 2013 – Jul 2017</p>
+            <h3>BS in Electrical Engineering</h3>
+            <p class="tl-org">COMSATS University Islamabad (Wah Campus), Pakistan · CGPA 3.58 / 4.00</p>
+            <p class="edu-thesis">Final-year project: <em>Embedded Deep Face Recognition for Car Access Control</em></p>
+          </article>
+        </div>
+        <ul class="awards">
+          <li><span class="award-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></span><div><b>Merit Scholarship</b><span>MS in Electrical Engineering, Air University · 2018</span></div></li>
+          <li><span class="award-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></span><div><b>First Position</b><span>Express Education &amp; Career Expo · 2017 · BS final-year project</span></div></li>
+          <li><span class="award-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></span><div><b>Third Position</b><span>FIT Conference · 2017 · BS final-year project</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== Contact ===================== -->
+    <section id="contact" class="section container">
+      <div class="section-head"><h2>Contact</h2></div>
+      <div class="contact-card">
+        <p class="contact-lead">I welcome conversations about research collaborations and academic or research opportunities.</p>
+        <ul class="contact-list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+            <span>
+              <a class="js-email" data-u="wtan" data-d="unileon.es" href="#contact"><span class="js-email-text">wtan [at] unileon [dot] es</span></a><br>
+              <a class="js-email" data-u="waqartanveer0" data-d="gmail.com" href="#contact"><span class="js-email-text">waqartanveer0 [at] gmail [dot] com</span></a>
+            </span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Group for Vision and Intelligent Systems (GVIS)<br>University of León, León, Spain</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2026 Waqar Tanveer · Last updated December 2026</span>
+      <a href="#about">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
+
+  <!-- Figure viewer, opened by the .js-zoom links -->
+  <dialog class="lightbox" aria-label="Figure viewer">
+    <div class="lb-inner">
+      <figure>
+        <img alt="">
+        <figcaption></figcaption>
+      </figure>
+      <button class="lb-btn lb-close" type="button" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <button class="lb-btn lb-prev" type="button" aria-label="Previous figure"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+      <button class="lb-btn lb-next" type="button" aria-label="Next figure"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+    </div>
+  </dialog>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
