@@ -466,6 +466,7 @@ section[id], .pub, #datasets, #under-review, .tl-item[id] { scroll-margin-top: c
 
 /* ---------- Cards ---------- */
 .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; }
+.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 .card {
   position: relative;
